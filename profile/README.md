@@ -6,4 +6,4 @@ This is the official GitHub organization for Rokaro, a USN Kongsberg bachelor's 
 
 The goal, with [Tronrud Engineering](https://www.tronrud.no/) as our project partner, was to design and simulate a mixing cell for industrial packaging logistics.
 
-This GitHub organization hosts some of the administrative work developed during the project period. Check out [our website](https://itfag.usn.no/grupper/gruppe3-v26/) for information about our project and the main project report.
+This GitHub organization hosts the code developed during the project period. Check out [our website](https://itfag.usn.no/grupper/gruppe3-v26/) for information about our project and the main project report.
